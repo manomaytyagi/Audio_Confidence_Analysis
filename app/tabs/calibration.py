@@ -21,6 +21,9 @@ def build_calibration_section():
             type="filepath",
             format="wav"
         )
+        
+        save_calibration_btn = gr.Button("SAVE")
+        
 
-    return calibration_section, Task1_audio_raw, Task2_audio_raw
+    return calibration_section, Task1_audio_raw, Task2_audio_raw, save_calibration_btn
     
