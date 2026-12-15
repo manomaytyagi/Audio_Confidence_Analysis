@@ -1,0 +1,8 @@
+gradio
+numpy
+pandas
+torch
+torchaudio
+transformers
+scikit-learn
+
